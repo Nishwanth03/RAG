@@ -1,0 +1,50 @@
+NVIDIA
+
+Overview:
+NVIDIA is a technology company founded in 1993. It is best known for GPUs and AI hardware.
+
+Core Business Areas:
+- Gaming GPUs
+- AI accelerators
+- Data center computing
+- Robotics
+- Automotive AI
+
+Popular Products:
+- GeForce RTX GPUs
+- H100 AI GPUs
+- CUDA platform
+- DGX systems
+
+Artificial Intelligence:
+NVIDIA hardware powers:
+- ChatGPT training
+- Deep learning
+- Computer vision
+- Scientific computing
+- AI inference systems
+
+CUDA:
+CUDA allows developers to use GPUs for parallel computing and AI training.
+
+Industries Using NVIDIA:
+- Healthcare
+- Self-driving cars
+- Robotics
+- Cloud computing
+- Scientific research
+
+Data Centers:
+NVIDIA GPUs are widely used in:
+- OpenAI
+- Google Cloud
+- Microsoft Azure
+- AWS
+
+Headquarters:
+Santa Clara, California, USA
+
+Interesting Facts:
+- NVIDIA GPUs are essential for training Large Language Models.
+- CUDA transformed GPU computing.
+- NVIDIA is one of the leading AI infrastructure companies.

@@ -1,0 +1,57 @@
+Microsoft
+
+Overview:
+Microsoft is a multinational technology company founded in 1975 by Bill Gates and Paul Allen.
+
+Major Products:
+- Windows
+- Microsoft Office
+- Azure
+- Xbox
+- LinkedIn
+- GitHub
+- Microsoft Teams
+
+Cloud Computing:
+Microsoft Azure provides:
+- Virtual machines
+- AI services
+- Databases
+- Kubernetes
+- Data analytics
+
+Artificial Intelligence:
+Microsoft invests heavily in AI through:
+- Azure AI
+- Copilot
+- OpenAI partnership
+- Enterprise AI tools
+
+Developer Tools:
+- Visual Studio
+- VS Code
+- GitHub Copilot
+- .NET framework
+
+Gaming:
+Microsoft owns Xbox and gaming studios.
+
+Acquisitions:
+- LinkedIn
+- GitHub
+- Activision Blizzard
+
+Business Areas:
+- Enterprise software
+- Cloud computing
+- AI infrastructure
+- Gaming
+- Productivity tools
+
+Headquarters:
+Redmond, Washington, USA
+
+Interesting Facts:
+- Microsoft Azure is one of the largest cloud platforms.
+- VS Code is one of the most popular code editors.
+- Microsoft partners with OpenAI for AI products.

@@ -1,0 +1,50 @@
+Tesla
+
+Overview:
+Tesla is an electric vehicle and clean energy company founded in 2003. Elon Musk became one of the major investors and later CEO.
+
+Major Products:
+- Model S
+- Model 3
+- Model X
+- Model Y
+- Cybertruck
+- Tesla Semi
+
+Energy Products:
+- Powerwall
+- Megapack
+- Solar Roof
+
+Artificial Intelligence:
+Tesla develops AI systems for:
+- Autonomous driving
+- Computer vision
+- Robotics
+
+Tesla uses neural networks and large-scale training infrastructure to improve self-driving capabilities.
+
+Manufacturing:
+Tesla operates Gigafactories in:
+- Texas
+- Nevada
+- Berlin
+- Shanghai
+
+Autopilot:
+Tesla vehicles use:
+- Cameras
+- Sensors
+- AI models
+- Real-time inference systems
+
+Robotics:
+Tesla is building humanoid robots called Optimus.
+
+Headquarters:
+Austin, Texas, USA
+
+Interesting Facts:
+- Tesla is one of the most valuable automobile companies.
+- Tesla focuses on sustainable energy.
+- Tesla trains AI models using massive GPU clusters.

@@ -1,0 +1,48 @@
+Google
+
+Overview:
+Google is a multinational technology company specializing in internet-related services and products. It was founded in 1998 by Larry Page and Sergey Brin at Stanford University.
+
+Core Products and Services:
+- Google Search
+- Gmail
+- Google Maps
+- YouTube
+- Google Drive
+- Android Operating System
+- Google Chrome
+- Google Cloud Platform
+- Google Photos
+
+Artificial Intelligence:
+Google invests heavily in AI research through Google DeepMind and Google Research. The company develops:
+- Gemini AI models
+- TensorFlow framework
+- AI-powered search
+- Speech recognition
+- Image recognition systems
+
+Cloud Computing:
+Google Cloud provides:
+- Virtual machines
+- Data analytics
+- AI APIs
+- Kubernetes services
+- BigQuery
+
+Business Model:
+Google primarily earns revenue through advertising, especially from Google Ads and YouTube Ads.
+
+Acquisitions:
+- YouTube
+- Android
+- DeepMind
+- Fitbit
+
+Headquarters:
+Mountain View, California, USA
+
+Interesting Facts:
+- Google processes billions of searches daily.
+- Android powers most smartphones globally.
+- TensorFlow is one of the most popular machine learning frameworks.
